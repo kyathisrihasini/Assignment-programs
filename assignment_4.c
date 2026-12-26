@@ -2,7 +2,7 @@
 void main()
 {
     int membership;
-    float amount;final_amount,discount;
+    float amount,final_amount,discount;
     printf(" enter amount : \n");
     scanf("%f",&amount);
     printf(" enter (membership (1),regular (0)) \n");

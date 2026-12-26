@@ -6,7 +6,7 @@ int main()
  scanf("%d",&a);
  if (a>0)
   printf("\n%d is positive",a);
- else if(a=0)
+ else if(a==0)
   printf("\n%d is zero",a);
  else
   printf("\n%d is negative",a);    

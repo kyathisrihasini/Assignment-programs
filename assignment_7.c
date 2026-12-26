@@ -23,7 +23,7 @@ void main()
         printf("Grade B");
     } 
     else if (mark >= 50){
-        printf("Grade C")
+        printf("Grade C");
      }
      else{
         printf("Fail");
